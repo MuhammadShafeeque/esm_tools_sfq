@@ -152,3 +152,9 @@ pack
 unpack
 jsbach_init_file
 calnoro
+# AI/LLM
+.github/agents
+.github/skills
+.github/chats
+.github/workflows/agents.yml
+.github/workflows/skills.yml 
