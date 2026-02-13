@@ -156,5 +156,6 @@ calnoro
 .github/agents
 .github/skills
 .github/chats
+.github/plans
 .github/workflows/agents.yml
 .github/workflows/skills.yml 
